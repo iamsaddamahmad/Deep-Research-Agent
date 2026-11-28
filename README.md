@@ -1,3 +1,5 @@
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 # Deep Research Agent
 
 A multi-agent research pipeline: ask a question, get a cited report — with a
@@ -87,3 +89,7 @@ per-node latency and how often the verification loop actually fires."
   deploy to Fly.io / Render / an AWS EC2 instance.
 - **Add your own document RAG**: let users upload a PDF and have the
   Researcher search a local vector store (Chroma) alongside the web.
+
+## License
+
+MIT License. See [LICENSE](LICENSE) for details.
