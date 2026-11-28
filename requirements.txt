@@ -1,0 +1,15 @@
+langgraph>=0.2.0
+tavily-python>=0.5.0
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+python-dotenv>=1.0.0
+langfuse>=2.0.0
+langchain>=0.3.0
+reportlab>=4.0.0
+requests>=2.31.0
+
+# LLM providers — you only strictly need the one matching the key
+# you put in .env, but installing all three lets you switch freely.
+langchain-anthropic>=0.2.0
+langchain-google-genai>=2.0.0
+langchain-openai>=0.2.0
